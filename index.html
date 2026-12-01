@@ -13,56 +13,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--rose:#ff7a59;--rose2:#2cc6c9;--peach:#ffd9c7;--sky:#bfe6f6;--gold:#f2a900;--ink:#12404f;--mut:#5d8590}
+:root{--rose:#c9893a;--rose2:#5fb3b8;--peach:#ffd9c7;--sky:#bfe6f6;--gold:#c9a24b;--ink:#12404f;--mut:#5d8590}
 *{box-sizing:border-box;margin:0}
-body{font-family:Tajawal,system-ui,sans-serif;line-height:1.8;color:var(--ink);background:linear-gradient(180deg,#eafcff 0,#fffdf3 520px,#e6fafa 1400px,#fffbea 100%);background-attachment:scroll}
-.hero{position:relative;overflow:hidden;text-align:center;padding:30px 18px 64px;background:linear-gradient(165deg,#ffe48a 0%,#9cecea 48%,#27bfc9 100%)}
+body{font-family:Tajawal,system-ui,sans-serif;line-height:1.8;color:var(--ink);background:linear-gradient(180deg,#f4fafa 0,#fdfbf6 520px,#f1f8f8 1400px,#fbf8f1 100%);background-attachment:scroll}
+.hero{position:relative;overflow:hidden;text-align:center;padding:30px 18px 64px;background:linear-gradient(170deg,#ffe9a8 0%,#7fd6d9 50%,#1aa3b5 100%)}
 .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
 .hero:before{width:260px;height:260px;background:rgba(255,255,255,.45);top:-90px;left:-70px}
-.hero:after{width:200px;height:200px;background:rgba(255,214,90,.6);bottom:-90px;right:-50px}
+.hero:after{width:200px;height:200px;background:rgba(255,200,70,.55);bottom:-90px;right:-50px}
 .hero>*{position:relative;z-index:1}
 .logo{width:120px;height:auto;display:block;margin:0 auto 6px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.12))}
-.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(40px,10vw,76px);line-height:1.25;color:#06546b}
+.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(40px,10vw,76px);line-height:1.25;color:#0b4a5a}
 .hero h1 span{color:var(--rose)}
 .hearts{font-size:22px;letter-spacing:10px;color:var(--rose2);margin:6px 0}
-.hero p{max-width:540px;margin:6px auto 0;font-size:18px;color:#0b5163}
-.valid{display:inline-block;margin-top:18px;background:#fff;color:#0a7f93;font-weight:800;padding:8px 20px;border-radius:999px;border:2px dashed #27bfc9;box-shadow:0 6px 18px rgba(10,127,147,.2)}
+.hero p{max-width:540px;margin:6px auto 0;font-size:18px;color:#255a67}
+.valid{display:inline-block;margin-top:18px;background:#fff;color:#1b7a86;font-weight:800;padding:8px 20px;border-radius:999px;border:2px solid #c9a24b;box-shadow:0 6px 18px rgba(10,127,147,.2)}
 main{max-width:1080px;margin:auto;padding:0 16px 30px}
-.tier{font-family:Amiri,serif;font-size:clamp(30px,6vw,42px);margin:50px 0 6px;text-align:center;color:#06667c}
+.tier{font-family:Amiri,serif;font-size:clamp(30px,6vw,42px);margin:50px 0 6px;text-align:center;color:#0e5b6c}
 .tier:before,.tier:after{content:"♥";font-size:16px;color:var(--rose2);margin:0 12px;vertical-align:middle}
 .grid{display:grid;gap:22px;grid-template-columns:1fr;margin-top:16px}
 @media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(6,110,130,.18);border:1px solid #c9f1f1;display:flex;flex-direction:column}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(11,74,90,.12);border:1px solid #dcecec;display:flex;flex-direction:column}
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
-.gal img{width:100%;height:105px;object-fit:cover;display:block}
+.gal img{background:#dcecec;width:100%;height:105px;object-fit:cover;display:block}
 .gal img:first-child{grid-column:1/4;height:210px}
-.body{padding:16px 22px 24px;flex:1;display:flex;flex-direction:column}.btn{align-self:stretch}ul{margin-bottom:18px}
-.city{display:inline-block;background:#d9f6f6;color:#0a6a7d;font-weight:700;font-size:13px;padding:2px 12px;border-radius:999px}
-.card h3{font-family:Amiri,serif;font-size:31px;font-weight:700;color:#06546b;line-height:1.3;margin-top:6px}
+.body{padding:16px 22px 24px;flex:1;display:flex;flex-direction:column}.btn{align-self:stretch}ul{margin-bottom:4px}
+.city{display:inline-block;background:#e4f1f1;color:#1b6a76;font-weight:700;font-size:13px;padding:2px 12px;border-radius:999px}
+.card h3{font-family:Amiri,serif;font-size:31px;font-weight:700;color:#0b4a5a;line-height:1.3;margin-top:6px}
 .kind{color:var(--mut);font-size:15px}
-.price{margin:14px 0;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,#e6fafa,#fff6d6);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.price b{font-family:Amiri,serif;font-size:44px;color:#e8602f;line-height:1}
-.price small{color:var(--mut)}.price .d{margin-right:auto;background:#fff;color:#0a7f93;font-weight:800;font-size:13px;padding:2px 12px;border-radius:999px;border:1px solid #9cecea}
+.price{margin:14px 0;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,#eef7f7,#fbf3df);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-family:Amiri,serif;font-size:44px;color:#0e6f7e;line-height:1}
+.price small{color:var(--mut)}.price .d{margin-right:auto;background:#fff;color:#1b7a86;font-weight:800;font-size:13px;padding:2px 12px;border-radius:999px;border:1px solid #b9dcdc}
 ul{list-style:none;padding:0}
 li{padding:4px 0;display:flex;gap:10px;font-size:16px}
 li:before{content:"✿";color:var(--gold);margin-top:1px}
 .note{font-size:12px;color:var(--mut);margin-top:10px}
 .btn{display:block;margin-top:auto;text-align:center;padding:13px;border-radius:999px;background:linear-gradient(135deg,#ffb347,#ff7a59);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 8px 18px rgba(255,122,89,.4)}
-.contact{margin:56px 0 10px;text-align:center;padding:34px 18px;border-radius:24px;background:linear-gradient(135deg,#ffe48a,#9cecea 55%,#27bfc9);box-shadow:0 10px 30px rgba(6,110,130,.18)}
-.contact h2{font-family:Amiri,serif;color:#06546b;font-size:32px}
+.contact{margin:56px 0 10px;text-align:center;padding:34px 18px;border-radius:24px;background:linear-gradient(135deg,#fbefd2,#cfeeee 55%,#8fd0d4);box-shadow:0 10px 30px rgba(11,74,90,.12)}
+.contact h2{font-family:Amiri,serif;color:#0b4a5a;font-size:32px}
 .nums{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:12px;direction:ltr}
-.nums a{color:#06546b;text-decoration:none;font-size:19px;font-weight:700;letter-spacing:.04em}
-footer{text-align:center;color:#06667c;padding:24px;font-family:Amiri,serif;font-size:22px}
+.nums a{color:#0b4a5a;text-decoration:none;font-size:19px;font-weight:700;letter-spacing:.04em}
+footer{text-align:center;color:#0e5b6c;padding:24px;font-family:Amiri,serif;font-size:22px}
 </style></head><body>
-<header class="hero"><img id="lg" class="logo" alt="Planet Trip">
-<h1>شهر العسل<br><span>شرم ودهب</span></h1><div class="hearts">☀ ♥ ≈ ♥ ☀</div>
+<header class="hero"><img id="lg" data-k="logo" class="logo" alt="Planet Trip" width="120" height="140">
+<h1>شهر العسل<br><span>شرم ودهب</span></h1><div class="hearts">✦ ♥ ✦</div>
 <p>ثلاث مستويات من الباكدجات للفردين، كل باكدج ٤ أيام / ٣ ليالي، بانتقالات ورحلات وإقامة تليق بأجمل أيامكم.</p>
 <div class="valid">الأسعار سارية حتى 24/12</div></header>
 <main id="m"></main>
 <footer>كيان تثق فيه</footer>
-<script src="d1.js"></script><script src="d2.js"></script><script src="d3.js"></script><script src="d4.js"></script><script src="d5.js"></script>
 <script>
-document.getElementById("lg").src=IM.logo;
+window.IM=window.IM||{};window.fill=function(){document.querySelectorAll("[data-k]").forEach(e=>{if(IM[e.dataset.k]&&!e.src)e.src=IM[e.dataset.k]})};
 const wa="201287683520";
 const tiers=[
 {t:"المستوى الاقتصادي",o:[
@@ -78,10 +77,24 @@ const nums=["01287683520","01031890475","01223814712","01229272540","01229248462
 let h="";
 for(const T of tiers){h+=`<h2 class="tier">${T.t}</h2><div class="grid">`;
 for(const o of T.o){const msg=encodeURIComponent(`مهتم بباكدج ${o.n} - ${o.c}`);
-h+=`<article class="card"><div class="gal">${o.ph.map(x=>`<img src="${IM[x]}" alt="${o.n}">`).join("")}</div><div class="body"><span class="city">${o.c}</span><h3>${o.n}</h3><div class="kind">${o.k}</div>
+h+=`<article class="card"><div class="gal">${o.ph.map(x=>`<img data-k="${x}" alt="${o.n}">`).join("")}</div><div class="body"><span class="city">${o.c}</span><h3>${o.n}</h3><div class="kind">${o.k}</div>
 <div class="price"><b>${o.p}</b><small>جنيه للفردين</small><span class="d">٤ أيام / ٣ ليالي</span></div><ul>${o.i.map(x=>`<li>${x}</li>`).join("")}</ul>
-<a class="btn" href="https://wa.me/${wa}?text=${msg}">احجز عبر واتساب ♥</a></div></article>`}
+</div></article>`}
 h+="</div>"}
 h+=`<section class="contact"><h2>للحجز والاستفسار</h2><div class="nums">${nums.map(n=>`<a href="tel:${n}">${n}</a>`).join("")}</div></section>`;
 document.getElementById("m").innerHTML=h;
+fill();["d1","d2","d3"].forEach(n=>{const e=document.createElement("script");e.src=n+".js";e.async=true;document.body.appendChild(e)});
 </script></body></html>
+<style>
+.tier{display:table;margin:50px auto 8px;padding:6px 34px;border-radius:999px;background:linear-gradient(135deg,#0e6f7e,#1aa3b5);color:#fff;box-shadow:0 8px 20px rgba(14,111,126,.3);border-bottom:3px solid #e2b860}
+.tier:before,.tier:after{color:#ffd978}
+.price{background:linear-gradient(135deg,#0e6f7e,#1aa3b5)!important;color:#fff}
+.price b{color:#fff!important;text-shadow:0 2px 0 rgba(0,0,0,.12)}
+.price small{color:#d6f3f3!important}
+.price .d{background:#ffd978!important;color:#5a3d00!important;border:0!important}
+.card{border:2px solid #e8d49b}
+.valid{background:#fff;border:2px solid #e2b860;box-shadow:0 8px 22px rgba(11,74,90,.25)}
+.contact{background:linear-gradient(135deg,#0e6f7e,#1aa3b5)}
+.contact h2{color:#fff}.nums a{color:#ffe9a8}
+footer{color:#0e5b6c}
+</style>
