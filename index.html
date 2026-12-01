@@ -2,71 +2,79 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>باكدجات شهر العسل | شرم الشيخ ودهب</title>
-<meta name="description" content="باكدجات شهر العسل في شرم الشيخ ودهب بمستويين. الأسعار للفردين وتشمل الانتقالات.">
-<meta property="og:title" content="باكدجات شهر العسل | شرم الشيخ ودهب">
+<meta name="description" content="باكدجات شهر العسل في شرم الشيخ ودهب بثلاث مستويات. الأسعار للفردين وتشمل الانتقالات. الأسعار سارية حتى 24/12.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#06202c;--card:#0d3040;--gold:#c9a45c;--gold2:#e8d3a2;--txt:#ece7dc;--mut:#9a968c}
+:root{--rose:#e8607f;--rose2:#ff8fa8;--peach:#ffd9c7;--sky:#bfe6f6;--gold:#c9973b;--ink:#4a2f3a;--mut:#8b6f78}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--txt);font-family:Tajawal,system-ui,sans-serif;line-height:1.8}
-.hero{min-height:min(88vh,620px);display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 56px;background:linear-gradient(180deg,rgba(6,32,44,.15),rgba(6,32,44,.5) 60%,var(--bg)),var(--hero) center/cover}
-.brand{letter-spacing:.35em;font-size:12px;color:var(--gold2);position:absolute;top:26px;right:22px;direction:ltr}
-.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(38px,9vw,78px);line-height:1.25;color:#fff}
-.hero h1 span{color:var(--gold)}
-.hero p{max-width:560px;color:var(--gold2);font-size:18px;margin-top:10px}
-.line{width:64px;height:3px;background:linear-gradient(90deg,#3fe0cf,var(--gold));margin:18px 0}
-main{max-width:1080px;margin:auto;padding:0 18px 40px}
-.tier{font-family:Amiri,serif;font-size:clamp(28px,6vw,40px);color:var(--gold);margin:56px 0 4px;display:flex;align-items:center;gap:14px}
-.tier:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.5))}
-.grid{display:grid;gap:22px;grid-template-columns:1fr;margin-top:18px}
+body{font-family:Tajawal,system-ui,sans-serif;line-height:1.8;color:var(--ink);background:linear-gradient(180deg,#fff3f0 0,#fffaf7 420px,#f3fbff 1400px,#fff6f3 100%);background-attachment:scroll}
+.hero{position:relative;overflow:hidden;text-align:center;padding:30px 18px 64px;background:linear-gradient(160deg,#ffe3d6 0%,#ffc9d7 45%,#cdeaf8 100%)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
+.hero:before{width:260px;height:260px;background:rgba(255,255,255,.45);top:-90px;left:-70px}
+.hero:after{width:200px;height:200px;background:rgba(255,196,120,.45);bottom:-90px;right:-50px}
+.hero>*{position:relative;z-index:1}
+.logo{width:120px;height:auto;display:block;margin:0 auto 6px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.12))}
+.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(40px,10vw,76px);line-height:1.25;color:#7a2540}
+.hero h1 span{color:var(--rose)}
+.hearts{font-size:22px;letter-spacing:10px;color:var(--rose2);margin:6px 0}
+.hero p{max-width:540px;margin:6px auto 0;font-size:18px;color:#6b3a4c}
+.valid{display:inline-block;margin-top:18px;background:#fff;color:#b23a5c;font-weight:800;padding:8px 20px;border-radius:999px;border:2px dashed var(--rose2);box-shadow:0 6px 18px rgba(232,96,127,.2)}
+main{max-width:1080px;margin:auto;padding:0 16px 30px}
+.tier{font-family:Amiri,serif;font-size:clamp(30px,6vw,42px);margin:50px 0 6px;text-align:center;color:#8c2b4a}
+.tier:before,.tier:after{content:"♥";font-size:16px;color:var(--rose2);margin:0 12px;vertical-align:middle}
+.grid{display:grid;gap:22px;grid-template-columns:1fr;margin-top:16px}
 @media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--card);border:1px solid rgba(201,164,92,.22);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
-.gal img{flex:0 0 100%;width:100%;height:280px;object-fit:cover;scroll-snap-align:center}
-.body{padding:22px}
-.city{color:#3fe0cf;font-weight:700;font-size:13px;letter-spacing:.08em}
-.card h3{font-family:Amiri,serif;font-size:30px;font-weight:700;color:#fff;line-height:1.3}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(180,90,120,.15);border:1px solid #ffe1e8;display:flex;flex-direction:column}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;gap:3px}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;height:270px;object-fit:cover;scroll-snap-align:center}
+.dots{text-align:center;color:var(--rose2);font-size:11px;letter-spacing:4px;padding:6px 0 0}
+.body{padding:16px 22px 24px;flex:1;display:flex;flex-direction:column}.btn{align-self:stretch}ul{margin-bottom:18px}
+.city{display:inline-block;background:var(--sky);color:#1d5f7c;font-weight:700;font-size:13px;padding:2px 12px;border-radius:999px}
+.card h3{font-family:Amiri,serif;font-size:31px;font-weight:700;color:#7a2540;line-height:1.3;margin-top:6px}
 .kind{color:var(--mut);font-size:15px}
-.price{margin:16px 0;padding:14px 0;border-block:1px solid rgba(201,164,92,.25);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.price b{font-family:Amiri,serif;font-size:42px;color:var(--gold2);line-height:1}
+.price{margin:14px 0;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,#fff0f3,#fff7e6);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-family:Amiri,serif;font-size:44px;color:var(--rose);line-height:1}
 .price small{color:var(--mut)}
 ul{list-style:none;padding:0}
-li{padding:5px 0 5px 0;display:flex;gap:10px;font-size:16px}
-li:before{content:"✦";color:var(--gold);font-size:12px;margin-top:6px}
-.note{font-size:12px;color:var(--mut);margin-top:12px}
-.btn{display:block;margin-top:20px;text-align:center;padding:13px;border-radius:999px;background:linear-gradient(135deg,#d9b872,#b88f45);color:#1a1405;font-weight:700;text-decoration:none}
-.contact{margin:60px 0 10px;text-align:center;padding:34px 18px;border:1px solid rgba(201,164,92,.3);border-radius:18px;background:radial-gradient(circle at 50% 0,#14485c,var(--card))}
-.contact h2{font-family:Amiri,serif;color:var(--gold);font-size:30px}
-.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:14px;direction:ltr}
-.nums a{color:var(--txt);text-decoration:none;font-size:18px;letter-spacing:.04em}
-footer{text-align:center;color:var(--mut);padding:26px;font-family:Amiri,serif;font-size:20px}
+li{padding:4px 0;display:flex;gap:10px;font-size:16px}
+li:before{content:"✿";color:var(--gold);margin-top:1px}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+.btn{display:block;margin-top:auto;text-align:center;padding:13px;border-radius:999px;background:linear-gradient(135deg,#ff8fa8,#e8607f);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 8px 18px rgba(232,96,127,.35)}
+.contact{margin:56px 0 10px;text-align:center;padding:34px 18px;border-radius:24px;background:linear-gradient(135deg,#ffe3d6,#ffd0dc 55%,#cdeaf8);box-shadow:0 10px 30px rgba(180,90,120,.15)}
+.contact h2{font-family:Amiri,serif;color:#7a2540;font-size:32px}
+.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:12px;direction:ltr}
+.nums a{color:#7a2540;text-decoration:none;font-size:19px;font-weight:700;letter-spacing:.04em}
+footer{text-align:center;color:#8c2b4a;padding:24px;font-family:Amiri,serif;font-size:22px}
 </style></head><body>
-<header class="hero"><div class="brand">PLANET TRIP</div>
-<h1>شهر العسل<br><span>شرم ودهب</span></h1><div class="line"></div>
-<p>ثلاث مستويات من الباكدجات للفردين، بانتقالات ورحلات وإقامة تليق بأجمل أيامكم.</p></header>
+<header class="hero"><img id="lg" class="logo" alt="Planet Trip">
+<h1>شهر العسل<br><span>شرم ودهب</span></h1><div class="hearts">♥ ✿ ♥</div>
+<p>ثلاث مستويات من الباكدجات للفردين، بانتقالات ورحلات وإقامة تليق بأجمل أيامكم.</p>
+<div class="valid">الأسعار سارية حتى 24/12</div></header>
 <main id="m"></main>
 <footer>كيان تثق فيه</footer>
-<script src="d1.js"></script><script src="d2.js"></script><script src="d3.js"></script><script src="d4.js"></script><script>
-document.documentElement.style.setProperty("--hero","url("+IM.lodge1+")");
+<script src="d1.js"></script><script src="d2.js"></script><script src="d3.js"></script><script src="d4.js"></script><script src="d5.js"></script>
+<script>
+document.getElementById("lg").src=IM.logo;
 const wa="201287683520";
 const tiers=[
 {t:"المستوى الاقتصادي",o:[
-{c:"شرم الشيخ",n:"فندق تركواز",k:"إقامة هاف بورد",p:"17,700",ph:["turq2","turq1","turq4"],i:["انتقالات ذهاب وعودة","إقامة هاف بورد","رحلة اليخت","رحلة السفاري"]},
-{c:"دهب",n:"كامب تورينو",k:"الإقامة في الكامب",p:"7,500",ph:["dahab_lagoon","dahab_hike","dahab_blue"],note:"الصور من دهب وسيناء كأجواء للمكان.",i:["انتقالات ذهاب وعودة","الإقامة في الكامب","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة جبل الطويلات","رحلة السفاري"]}]},
+{c:"شرم الشيخ",n:"فندق تركواز",k:"إقامة هاف بورد",p:"17,700",ph:["turq1","turq2","turq3","turq4"],i:["انتقالات ذهاب وعودة","إقامة هاف بورد","رحلة اليخت","رحلة السفاري"]},
+{c:"دهب",n:"كامب تورينو",k:"الإقامة في الكامب",p:"7,500",ph:["camp1","camp2","camp3","camp4"],i:["انتقالات ذهاب وعودة","الإقامة في الكامب","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة جبل الطويلات","رحلة السفاري"]}]},
 {t:"المستوى المتوسط",o:[
-{c:"شرم الشيخ",n:"فندق غزالة بيتش",k:"إقامة سوفت",p:"23,400",ph:["ghaz1","ghaz2","ghaz3"],i:["انتقالات ذهاب وعودة","إقامة سوفت","رحلة السفاري","رحلة اليخت"]},
-{c:"دهب",n:"دهب بيتش لودج",k:"إقامة وفطار",p:"9,900",ph:["lodge3","lodge4","lodge2","lodge1"],i:["انتقالات ذهاب وعودة","الفطار","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة سهرة جبل الطويلات","رحلة السفاري"]}]},
+{c:"شرم الشيخ",n:"فندق غزالة بيتش",k:"إقامة سوفت",p:"23,400",ph:["ghz1","ghz2","ghz3","ghz4"],i:["انتقالات ذهاب وعودة","إقامة سوفت","رحلة السفاري","رحلة اليخت"]},
+{c:"دهب",n:"دهب بيتش لودج",k:"إقامة وفطار",p:"9,900",ph:["lod1","lod2","lod3","lod4"],i:["انتقالات ذهاب وعودة","الفطار","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة سهرة جبل الطويلات","رحلة السفاري"]}]},
 {t:"المستوى المميز",o:[
-{c:"شرم الشيخ",n:"مارينا شرم",k:"إقامة سوفت",p:"37,700",ph:["mar1","mar5","mar3"],i:["انتقالات ذهاب وعودة","إقامة سوفت","عشاء رومانسي","رحلة السفاري","رحلة اليخت"]},
-{c:"دهب",n:"ريتاك دهب ريزورت",k:"إقامة هاف بورد",p:"19,600",ph:["ret3","ret4"],i:["انتقالات ذهاب وعودة","إقامة هاف بورد","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة السفاري","رحلة اليخت"]}]}];
+{c:"شرم الشيخ",n:"مارينا شرم",k:"إقامة سوفت",p:"37,700",ph:["mar1","mar2","mar3","mar4"],i:["انتقالات ذهاب وعودة","إقامة سوفت","عشاء رومانسي","رحلة السفاري","رحلة اليخت"]},
+{c:"دهب",n:"ريتاك دهب ريزورت",k:"إقامة هاف بورد",p:"19,600",ph:["ret1","ret2","ret3","ret4"],i:["انتقالات ذهاب وعودة","إقامة هاف بورد","عشاء رومانسي","رحلة شاطئ اللاجونا","رحلة محمية الثري بولز","رحلة السفاري","رحلة اليخت"]}]}];
 const nums=["01287683520","01031890475","01223814712","01229272540","01229248462"];
 let h="";
 for(const T of tiers){h+=`<h2 class="tier">${T.t}</h2><div class="grid">`;
 for(const o of T.o){const msg=encodeURIComponent(`مهتم بباكدج ${o.n} - ${o.c}`);
-h+=`<article class="card"><div class="gal">${o.ph.map(x=>`<img loading="lazy" src="${IM[x]}" alt="${o.n}">`).join("")}</div><div class="body"><div class="city">${o.c}</div><h3>${o.n}</h3><div class="kind">${o.k}</div>
-<div class="price"><b>${o.p}</b><small>جنيه للفردين</small></div><ul>${o.i.map(x=>`<li>${x}</li>`).join("")}</ul>${o.note?`<div class="note">${o.note}</div>`:""}
-<a class="btn" href="https://wa.me/${wa}?text=${msg}">احجز عبر واتساب</a></div></article>`}
+h+=`<article class="card"><div class="gal">${o.ph.map(x=>`<img loading="lazy" src="${IM[x]}" alt="${o.n}">`).join("")}</div><div class="dots">${o.ph.map(()=>"●").join(" ")}</div><div class="body"><span class="city">${o.c}</span><h3>${o.n}</h3><div class="kind">${o.k}</div>
+<div class="price"><b>${o.p}</b><small>جنيه للفردين</small></div><ul>${o.i.map(x=>`<li>${x}</li>`).join("")}</ul>
+<a class="btn" href="https://wa.me/${wa}?text=${msg}">احجز عبر واتساب ♥</a></div></article>`}
 h+="</div>"}
 h+=`<section class="contact"><h2>للحجز والاستفسار</h2><div class="nums">${nums.map(n=>`<a href="tel:${n}">${n}</a>`).join("")}</div></section>`;
 document.getElementById("m").innerHTML=h;
