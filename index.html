@@ -83,7 +83,7 @@ h+=`<article class="card"><div class="gal">${o.ph.map(x=>`<img data-k="${x}" alt
 h+="</div>"}
 h+=`<section class="contact"><h2>للحجز والاستفسار</h2><div class="nums">${nums.map(n=>`<a href="tel:${n}">${n}</a>`).join("")}</div></section>`;
 document.getElementById("m").innerHTML=h;
-fill();["d1","d2","d3"].forEach(n=>{const e=document.createElement("script");e.src=n+".js";e.async=true;document.body.appendChild(e)});
+fill();["d1","d2","d3"].forEach(n=>{const e=document.createElement("script");e.src=n+".js?v=4";e.async=true;e.onload=fill;document.body.appendChild(e)});
 </script></body></html>
 <style>
 .tier{display:table;margin:50px auto 8px;padding:6px 34px;border-radius:999px;background:linear-gradient(135deg,#0e6f7e,#1aa3b5);color:#fff;box-shadow:0 8px 20px rgba(14,111,126,.3);border-bottom:3px solid #e2b860}
